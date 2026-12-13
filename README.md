@@ -4,7 +4,7 @@ Installers and the auto-update feed for SmartIDE. Source code and the licence si
 
 ## Demo
 
-![SmartIDE answering in the floating overlay while the IDE sits behind](docs/media/smartide-demo.gif)
+[![SmartIDE answering in the floating overlay while the IDE sits behind](docs/media/smartide-demo.gif)](https://cdn.jsdelivr.net/gh/mahi80/smartide-downloads@main/docs/media/smartide-demo.mp4)
 
 **[Watch the 2-minute walkthrough with voice-over (MP4)](https://cdn.jsdelivr.net/gh/mahi80/smartide-downloads@main/docs/media/smartide-demo.mp4)** — one real take, recorded on Windows. It opens in the browser player with sound; to keep a copy, [download the MP4](https://github.com/mahi80/smartide-downloads/releases/download/v0.1.19/smartide-demo.mp4).
 
