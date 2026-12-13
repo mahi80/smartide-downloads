@@ -6,7 +6,7 @@ Installers and the auto-update feed for SmartIDE. Source code and the licence si
 
 ![SmartIDE answering in the floating overlay while the IDE sits behind](docs/media/smartide-demo.gif)
 
-**[Watch the 2-minute walkthrough with voice-over (MP4)](https://raw.githubusercontent.com/mahi80/smartide-downloads/main/docs/media/smartide-demo.mp4)** — one real take, recorded on Windows. It opens in the browser player with sound; to keep a copy, [download the MP4](https://github.com/mahi80/smartide-downloads/releases/download/v0.1.19/smartide-demo.mp4).
+**[Watch the 2-minute walkthrough with voice-over (MP4)](https://cdn.jsdelivr.net/gh/mahi80/smartide-downloads@main/docs/media/smartide-demo.mp4)** — one real take, recorded on Windows. It opens in the browser player with sound; to keep a copy, [download the MP4](https://github.com/mahi80/smartide-downloads/releases/download/v0.1.19/smartide-demo.mp4).
 
 The walkthrough shows the whole loop: one shortcut answers in a floating panel that is excluded from screen capture; a small IDE with a project tree, editor, terminal and git panel; repository chat over your own code; a live session that a second laptop joins over a one-time link to edit the same files and download the project as a zip; and the licence card. API keys stay encrypted on the machine that saved them.
 
