@@ -2,7 +2,31 @@
 
 Installers and the auto-update feed for SmartIDE. Source code and the licence signer are kept private.
 
-SmartIDE is a compact desktop coding workspace for Windows, macOS and Linux: a small IDE with a project tree, editor, terminal and git panel, a floating assistant overlay summoned with one shortcut, repository chat that reads your code and asks for approval before every edit, parallel plan runs in isolated worktrees, and a live session another machine can join from one link. API keys stay encrypted on the machine that saved them.
+## What is SmartIDE?
+
+SmartIDE is a compact desktop coding workspace for Windows, macOS and Linux: a small IDE — project tree, editor, terminal and git panel — plus a floating assistant that opens over any app with one shortcut. It is built for hands-on work: the assistant reads your repository, edits files with backups, waits for your approval before it runs commands, and every change can be undone. What you get:
+
+- **Answers beside your code, not in a browser tab.** One shortcut summons the overlay; ask about a screenshot or your selection and the reply streams in place, without switching windows.
+- **Review-first repository chat.** The chat agent scans the whole project, edits files with backups (Undo), and asks before it runs anything on your machine. Nothing touches your disk silently.
+- **Parallel work that stays reversible.** Up to two background agents run in isolated git worktrees; each run shows its own diff, and you merge it into your branch or discard it with one click.
+- **A second pair of eyes in one link.** Share the live workspace and a guest joins from a browser — editing the same files, with the project downloadable as a zip. Sessions last fifteen minutes and allow up to eight guests.
+- **Your credentials stay yours.** API keys are encrypted with the OS keychain (DPAPI on Windows) on the machine that saved them. Enterprise Claude seats without API keys work through the installed Claude Code CLI.
+- **Skills attach themselves.** Repository chat and background runs pick up matching `SKILL.md` files from `~/.claude/skills`, `~/.agents/skills` and the open project, so a repo's own release-note rules or review checklist apply automatically.
+- **One price.** Free for three months, then $20 once per machine, activated offline.
+
+## How SmartIDE differs
+
+|  | **SmartIDE** | **Heavyweight agentic IDE** (e.g. Antigravity) | **Editor + AI plugin** (e.g. VS Code + Copilot) |
+| --- | --- | --- | --- |
+| Everyday shape | Floating overlay on one shortcut, plus a compact IDE | Full IDE built around long autonomous sessions | Your existing editor with a chat sidebar |
+| Who checks the work | You, as it happens: commands wait for approval, edits are undoable | The agent runs to completion, then verifies in a browser | You accept suggestions one at a time |
+| Parallel agents | Up to two runs in isolated git worktrees; per-run diff, merge or discard | Agent manager for long missions (varies by vendor) | No built-in worktree isolation |
+| Second pair of eyes | One link: a guest joins in a browser, edits land on your disk | Account-based collaboration | Extension-dependent |
+| Credentials | Keys encrypted on-device, or a Claude subscription seat via Claude Code CLI | Vendor account | Vendor account |
+| Model choice | Anthropic, OpenRouter fallback, Qoder CLI, Claude CLI | Vendor-selected | Vendor-selected |
+| Price | 3-month trial, then $20 once per machine | Plan-dependent | Subscription per seat |
+
+**Why that is better for hands-on work:** you review every step instead of auditing an unattended run — approvals before commands, Undo on edits, and a diff/merge/discard decision per background run. **Why it wins for enterprise seats:** the Claude CLI provider runs on a subscription seat with no API key, and your keys never leave the machine. **Why the price is different:** one $20 licence per machine instead of a per-seat subscription.
 
 ## What's new in 0.1.24
 
@@ -23,7 +47,7 @@ They are different tools.
 
 Antigravity is a heavyweight agentic IDE. It plans and executes long autonomous coding sessions and verifies its work in a browser. That is the right shape for shipping a feature while you do something else.
 
-SmartIDE is deliberately smaller. One shortcut opens a floating assistant beside your editor, the repo chat reads your code and asks for approval before every edit (with Undo), a one-link live session brings in a second pair of eyes, and your API keys never leave your machine.
+SmartIDE is deliberately smaller. One shortcut opens a floating assistant beside your editor, the repo chat reads your code, asks before it runs commands and makes every edit undoable, a one-link live session brings in a second pair of eyes, and your API keys never leave your machine.
 
 Use Antigravity for long unattended runs; keep SmartIDE for the changes you want to review as they happen.
 
