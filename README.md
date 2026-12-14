@@ -1,6 +1,6 @@
 # SmartIDE downloads
 
-Installers and the auto-update feed for SmartIDE. Source code and the licence signer are kept private.
+Installers and the auto-update feed for SmartIDE. Source code lives at [mahi80/SmartIDE](https://github.com/mahi80/SmartIDE); the licence signer stays in a separate private repository.
 
 ## What is SmartIDE?
 
