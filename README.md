@@ -28,10 +28,10 @@ SmartIDE is a compact desktop coding workspace for Windows, macOS and Linux: a s
 
 **Why that is better for hands-on work:** you review every step instead of auditing an unattended run — approvals before commands, Undo on edits, and a diff/merge/discard decision per background run. **Why it wins for enterprise seats:** the Claude CLI provider runs on a subscription seat with no API key, and your keys never leave the machine. **Why the price is different:** one $20 licence per machine instead of a per-seat subscription.
 
-## What's new in 0.1.24
+## What's new in 0.1.25
 
-- Claude subscription seats: a new **Claude CLI** provider runs the floating assistant through the Claude Code CLI signed in with your Claude subscription, so enterprise seats without API keys work. API-key environment variables are stripped for the call so the seat login wins.
-- Skills attach automatically: repository chat and background runs discover `SKILL.md` files from `~/.claude/skills`, `~/.agents/skills` and the open project, and attach up to two that match your request — a repo's own release-note rules or a code-review checklist, for example. Type `/skill-name` to force one in.
+- Updates download reliably: a second update check during an active download (for example, pressing Check for updates while the app is already fetching) no longer starts a rival download into the same folder, which could make the finished file fail to install.
+- Skills with Windows line endings: a `SKILL.md` saved with CRLF endings now parses its frontmatter correctly, so its description and metadata are picked up instead of falling back to the body text.
 
 ### Why this instead of Antigravity?
 
