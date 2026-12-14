@@ -59,4 +59,4 @@ The app checks this repository for new versions at launch and every six hours. W
 
 ## Licence
 
-SmartIDE is free for a 3-month trial. After that, enter a licence key in the app (Settings → Licence). A key costs $20, is bound to one machine, and is activated offline. Send the Machine ID shown in the app to get a key.
+SmartIDE is free for a 3-month trial. After that, enter a licence key in the app (Settings → Licence). A key costs $20, is bound to one machine, and is activated offline. Send the Machine ID shown in the app to get a key; keys are issued from a separate private signer repository, so the app carries only the public verification key.
