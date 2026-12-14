@@ -16,7 +16,9 @@ SmartIDE is a compact desktop coding workspace for Windows, macOS and Linux: a s
 
 ## Demo
 
-[Watch the 86-second feature tour (MP4)](https://github.com/mahi80/smartide-downloads/releases/download/v0.1.27/smartide-demo.mp4) — overlay assistant, embedded terminal, review-first edits, skills, and parallel agents.
+[![Watch the 86-second feature tour](demo/poster.png)](demo/smartide-demo.mp4)
+
+[Watch the 86-second feature tour (MP4)](demo/smartide-demo.mp4) — plays in the browser: overlay assistant, embedded terminal, review-first edits, skills, and parallel agents. The same file is attached to the [latest release](https://github.com/mahi80/smartide-downloads/releases/latest/download/smartide-demo.mp4).
 
 ## How SmartIDE differs
 
