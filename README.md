@@ -19,7 +19,13 @@ The walkthrough shows the whole loop: press one shortcut and the answer streams 
 
 ### Why this instead of Antigravity?
 
-They are different tools. Antigravity is a heavyweight agentic IDE: it plans and executes long autonomous coding sessions and verifies its work in a browser — great for shipping a feature unattended. SmartIDE is deliberately smaller: one shortcut opens a floating assistant beside your editor, the repo chat asks for approval before every edit, a one-link session brings in a second pair of eyes, and your API keys never leave your machine. Use Antigravity for long unattended runs; reach for SmartIDE for hands-on work.
+They are different tools.
+
+Antigravity is a heavyweight agentic IDE. It plans and executes long autonomous coding sessions and verifies its work in a browser. That is the right shape for shipping a feature while you do something else.
+
+SmartIDE is deliberately smaller. One shortcut opens a floating assistant beside your editor, the repo chat reads your code and asks for approval before every edit (with Undo), a one-link live session brings in a second pair of eyes, and your API keys never leave your machine.
+
+Use Antigravity for long unattended runs; keep SmartIDE for the changes you want to review as they happen.
 
 **Windows:** download [SmartIDE-Setup.exe](https://github.com/mahi80/smartide-downloads/releases/latest/download/SmartIDE-Setup.exe) and run it. SmartScreen may warn once because the build is not code-signed — choose **More info → Run anyway**.
 
