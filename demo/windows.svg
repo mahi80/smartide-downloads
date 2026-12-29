@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="190" height="46" viewBox="0 0 190 46">
+  <rect x="1" y="1" width="188" height="44" rx="9" fill="#4054cd" stroke="#7387ff"/>
+  <path d="M21 14v14m-6-6 6 6 6-6m-14 9h16" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="106" y="28" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="14" font-weight="bold">Windows setup</text>
+</svg>
