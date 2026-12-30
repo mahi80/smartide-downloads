@@ -56,10 +56,13 @@ On a Mac, check **Apple menu → About This Mac** for the chip or processor. The
 
 https://github.com/user-attachments/assets/0a0a1d85-05fd-458e-b6af-f6ebecdbf8cd
 
-[Download the 86-second tour](demo/smartide-demo.mp4?raw=true) · Recorded on an earlier version; some controls have moved.
+[Download the 86-second tour](demo/smartide-demo.mp4?raw=true) · Recorded on v0.1.25, so some controls have moved.
 
 - **Plan with Maya.** Describe what you want to build, review the design and decide how you'll know it works before starting implementation.
 - **Work beside your code.** Ask the assistant to explain a file or suggest a change. Review edits and undo them when needed.
+- **Undo a whole step.** Each change lands as a checkpoint that lists the files it touched, so you can roll the step back in one click.
+- **See what a change breaks.** Open the code graph to follow imports, check a file's blast radius and export the result as a knowledge bundle.
+- **Run QA before you ship.** QA mode drives the app in a separate copy of your project and reports what it actually saw, with screenshots.
 - **Try alternatives.** Run tasks in separate Git workspaces and compare the changes before merging.
 - **Invite a collaborator.** Start a Live session and choose when the invitation expires. Share only with people you trust to access your project.
 
